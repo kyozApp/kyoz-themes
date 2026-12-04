@@ -1,30 +1,31 @@
 # Kyoz
 
-Dos variantes oscuras para [Zed](https://zed.dev): una de fondo profundo para
-habitaciones tenues y otra de carbón más claro para espacios iluminados.
+Dos variantes oscuras para [Zed](https://zed.dev), inspiradas en la paleta de
+Dracula Pro con acentos moderados: una de fondo profundo para habitaciones
+tenues y otra más clara para espacios iluminados.
 
 ## Variantes
 
 | Tema          | Apariencia | Fondo     |
 | ------------- | ---------- | --------- |
-| **Kyoz**      | Oscuro     | `#24252B` |
-| **Kyoz Día**  | Oscuro     | `#33343B` |
+| **Kyoz**      | Oscuro     | `#22212C` |
+| **Kyoz Día**  | Oscuro     | `#322F3C` |
 
 ## Paleta
 
 | Rol            | Kyoz      | Kyoz Día   |
 | -------------- | --------- | ---------- |
-| Fondo          | `#24252B` | `#33343B`  |
-| Editor         | `#292A30` | `#393B43`  |
-| Texto          | `#D0D0CB` | `#D4D3CE`  |
-| Texto atenuado | `#A09BAD` | `#B7B5C0`  |
-| Acento         | `#AA9BD6` | `#B9ADE0`  |
-| Palabra clave  | `#C292B5` | `#D1A3C4`  |
-| Función        | `#8FBA9A` | `#9ECAA5`  |
-| Cadena         | `#C7B982` | `#D7C994`  |
-| Tipo           | `#8FAEC8` | `#9BBBD7`  |
-| Comentario     | `#9693A1` | `#B7B5C0`  |
-| Error          | `#D18F8B` | `#D89692`  |
+| Fondo          | `#22212C` | `#322F3C`  |
+| Editor         | `#282630` | `#3B3946`  |
+| Texto          | `#D4D2DC` | `#D8D6DE`  |
+| Texto atenuado | `#A49CBE` | `#AFA9C2`  |
+| Acento         | `#A997E5` | `#B3A3E8`  |
+| Palabra clave  | `#D49BB8` | `#D9A6C1`  |
+| Función        | `#99C58F` | `#A4C99A`  |
+| Cadena         | `#D7C980` | `#D8CD99`  |
+| Tipo           | `#A8B5DD` | `#ABBCE0`  |
+| Comentario     | `#A49CBE` | `#AFA9C2`  |
+| Error          | `#D8968B` | `#DCA097`  |
 
 ## Instalación
 
