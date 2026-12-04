@@ -1,30 +1,30 @@
 # Kyoz
 
-Temas oscuro y claro para [Zed](https://zed.dev): modernos, de bajo contraste y
-pensados para reducir la fatiga visual en sesiones prolongadas.
+Temas oscuro y claro para [Zed](https://zed.dev): modernos, con contraste
+equilibrado y una paleta moderada para sesiones prolongadas.
 
 ## Variantes
 
 | Tema           | Apariencia | Fondo     |
 | -------------- | ---------- | --------- |
-| **Kyoz**       | Oscuro     | `#222129` |
-| **Kyoz Light** | Claro      | `#EFEDE7` |
+| **Kyoz**       | Oscuro     | `#24252B` |
+| **Kyoz Light** | Claro      | `#ECEAE4` |
 
 ## Paleta
 
 | Rol            | Kyoz      | Kyoz Light |
 | -------------- | --------- | ---------- |
-| Fondo          | `#222129` | `#EFEDE7`  |
-| Editor         | `#282730` | `#F6F4EE`  |
-| Texto          | `#D8D6D1` | `#44433F`  |
-| Texto atenuado | `#A09BAD` | `#74716B`  |
-| Acento         | `#AA9BD6` | `#6555AB`  |
+| Fondo          | `#24252B` | `#ECEAE4`  |
+| Editor         | `#292A30` | `#F4F2EC`  |
+| Texto          | `#D0D0CB` | `#46464B`  |
+| Texto atenuado | `#A09BAD` | `#74767D`  |
+| Acento         | `#AA9BD6` | `#655B9F`  |
 | Palabra clave  | `#C292B5` | `#986F89`  |
-| Función        | `#8FC49B` | `#4F805C`  |
-| Cadena         | `#D0C58F` | `#887543`  |
-| Tipo           | `#91AFCB` | `#4F7198`  |
-| Comentario     | `#928BA7` | `#77738F`  |
-| Error          | `#E09A8A` | `#CB3A2A`  |
+| Función        | `#8FBA9A` | `#4E7959`  |
+| Cadena         | `#C7B982` | `#806E43`  |
+| Tipo           | `#8FAEC8` | `#4D6D91`  |
+| Comentario     | `#9693A1` | `#77758B`  |
+| Error          | `#D18F8B` | `#AD5C54`  |
 
 ## Instalación
 
