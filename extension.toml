@@ -3,5 +3,5 @@ name = "Kyoz"
 version = "0.1.0"
 schema_version = 1
 authors = ["kyoz <kyoz.developer@gmail.com>"]
-description = "Tema oscuro moderno y de bajo contraste para reducir la fatiga visual en sesiones prolongadas"
+description = "Tema oscuro para Zed con variantes de carbón profundo y carbón claro"
 repository = "https://github.com/kyozApp/kyoz-themes"

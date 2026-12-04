@@ -8,23 +8,23 @@ habitaciones tenues y otra de carbón más claro para espacios iluminados.
 | Tema          | Apariencia | Fondo     |
 | ------------- | ---------- | --------- |
 | **Kyoz**      | Oscuro     | `#24252B` |
-| **Kyoz Día**  | Oscuro     | `#2B2C33` |
+| **Kyoz Día**  | Oscuro     | `#33343B` |
 
 ## Paleta
 
 | Rol            | Kyoz      | Kyoz Día   |
 | -------------- | --------- | ---------- |
-| Fondo          | `#24252B` | `#2B2C33`  |
-| Editor         | `#292A30` | `#33353C`  |
-| Texto          | `#D0D0CB` | `#DEDED9`  |
-| Texto atenuado | `#A09BAD` | `#AAA8B3`  |
-| Acento         | `#AA9BD6` | `#AA9BD6`  |
-| Palabra clave  | `#C292B5` | `#C292B5`  |
-| Función        | `#8FBA9A` | `#8FBA9A`  |
-| Cadena         | `#C7B982` | `#C7B982`  |
-| Tipo           | `#8FAEC8` | `#8FAEC8`  |
-| Comentario     | `#9693A1` | `#AAA8B3`  |
-| Error          | `#D18F8B` | `#D18F8B`  |
+| Fondo          | `#24252B` | `#33343B`  |
+| Editor         | `#292A30` | `#393B43`  |
+| Texto          | `#D0D0CB` | `#D4D3CE`  |
+| Texto atenuado | `#A09BAD` | `#B7B5C0`  |
+| Acento         | `#AA9BD6` | `#B9ADE0`  |
+| Palabra clave  | `#C292B5` | `#D1A3C4`  |
+| Función        | `#8FBA9A` | `#9ECAA5`  |
+| Cadena         | `#C7B982` | `#D7C994`  |
+| Tipo           | `#8FAEC8` | `#9BBBD7`  |
+| Comentario     | `#9693A1` | `#B7B5C0`  |
+| Error          | `#D18F8B` | `#D89692`  |
 
 ## Instalación
 
@@ -42,13 +42,13 @@ Para probar cambios localmente:
 
 ## Uso
 
-Para usar Kyoz como tema oscuro predeterminado:
+Para usar Kyoz Día como tema oscuro predeterminado:
 
 ```json
 {
   "theme": {
     "mode": "dark",
-    "dark": "Kyoz"
+    "dark": "Kyoz Día"
   }
 }
 ```
