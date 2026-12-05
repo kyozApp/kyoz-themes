@@ -375,8 +375,8 @@
                 "scrollbar.track.background": "#0d0c12ff",
                 "scrollbar.track.border": "#AFA0FF44",
                 "editor.foreground": "#f8f8f2ff",
-                "editor.background": "#15141bff",
-                "editor.gutter.background": "#15141bff",
+                "editor.background": "#22212cff",
+                "editor.gutter.background": "#22212cff",
                 "editor.subheader.background": "#1a1826ff",
                 "editor.active_line.background": "#AFA0FF33",
                 "editor.highlighted_line.background": "#44475aff",
@@ -618,7 +618,7 @@
                         "color": "#ff9b86ff"
                     }
                 },
-                "terminal.background": "#15141bff",
+                "terminal.background": "#22212cff",
                 "terminal.foreground": "#f8f8f2ff",
                 "terminal.bright_foreground": "#f9f9f5ff",
                 "terminal.dim_foreground": "#c6c6c2ff",
