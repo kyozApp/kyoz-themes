@@ -1,8 +1,8 @@
 # Kyoz
 
 Dos variantes oscuras para [Zed](https://zed.dev), inspiradas en la paleta de
-Dracula Pro con acentos moderados: una de fondo profundo para habitaciones
-tenues y otra más clara para espacios iluminados.
+Dracula Pro: una de fondo profundo con acentos suaves para habitaciones tenues
+y otra de fondo más claro con acentos vivos para espacios iluminados.
 
 ## Variantes
 
@@ -17,15 +17,16 @@ tenues y otra más clara para espacios iluminados.
 | -------------- | --------- | ---------- |
 | Fondo          | `#22212C` | `#322F3C`  |
 | Editor         | `#282630` | `#3B3946`  |
-| Texto          | `#D4D2DC` | `#D8D6DE`  |
-| Texto atenuado | `#A49CBE` | `#AFA9C2`  |
-| Acento         | `#A997E5` | `#B3A3E8`  |
-| Palabra clave  | `#D49BB8` | `#D9A6C1`  |
-| Función        | `#99C58F` | `#A4C99A`  |
-| Cadena         | `#D7C980` | `#D8CD99`  |
-| Tipo           | `#A8B5DD` | `#ABBCE0`  |
-| Comentario     | `#A49CBE` | `#AFA9C2`  |
-| Error          | `#D8968B` | `#DCA097`  |
+| Texto          | `#D4D2DC` | `#E2DFEB`  |
+| Texto atenuado | `#A49CBE` | `#A79FD0`  |
+| Acento         | `#A997E5` | `#AFA0FF`  |
+| Palabra clave  | `#D49BB8` | `#FF8FC9`  |
+| Función        | `#99C58F` | `#8AFF80`  |
+| Propiedad      | `#87C7BD` | `#7FFFE8`  |
+| Cadena         | `#D7C980` | `#FFF98C`  |
+| Tipo           | `#A8B5DD` | `#93B5FF`  |
+| Comentario     | `#A49CBE` | `#A79FD0`  |
+| Error          | `#D8968B` | `#FF9B86`  |
 
 ## Instalación
 
